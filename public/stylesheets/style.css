@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #0f172a;
+    color: #e5e7eb;
+    padding: 40px 0 0 60px;
+}
+h1 {
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+div.form {
+    width: 70vw;
+}
+form.form {
+    background: #020617;
+    padding: 24px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.textname {
+    padding: 12px 14px;
+    font-size: 14px;
+    line-height: 1.4;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #020617;
+    color: #f8fafc;
+}
+.textdes {
+    min-height: 140px;
+    padding: 14px;
+    font-size: 14px;
+    line-height: 1.5;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #020617;
+    color: #f8fafc;
+    resize: vertical;
+}
+.textname::placeholder,
+.textdes::placeholder {
+    color: #94a3b8;
+}
+
+
+.btn {
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+
+.create {
+    width: 70vw;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 30px;
+}
+
+
+.create h3 {
+    background: #020617;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 15px;
+    color: #f8fafc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.create h3 a {
+    font-size: 13px;
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+.create h3 a:hover {
+    text-decoration: underline;
+}
+
+
+.create h1 {
+    font-size: 20px;
+    color: #94a3b8;
+}

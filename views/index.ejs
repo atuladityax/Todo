@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <div class="form">
+    <form class="form" action="/create" method="POST">
+        <input class="textname" type="text" name="title" placeholder="Title goes here.. ">
+        <textarea class="textdes" name="details" placeholder="Write your task details here..."></textarea>
+        <button type="submit" class="btn">Create Task</button>
+    </form>
+</div>
+
+<div class="create">
+    <% if (files && files.length > 0) { %>
+        <% files.forEach(function(val) { %>
+            <h3>
+                <%= val %>
+                <a href="#">Read More</a>
+            </h3>
+        <% }) %>
+    <% } else { %>
+        <h1>No Task Yet</h1>
+    <% } %>
+</div>
+
+</body>
+</html>
